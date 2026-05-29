@@ -1,0 +1,167 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@plugin "@tailwindcss/typography";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  /* Brand palette */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-champagne: var(--champagne);
+  --color-champagne-light: var(--champagne-light);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  /* Radii */
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.6);
+  --radius-full: 9999px;
+
+  /* Fonts */
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-serif: var(--font-fraunces);
+}
+
+:root {
+  /* Off-white ground */
+  --background: oklch(0.98 0.004 80);
+  --foreground: oklch(0.09 0.004 30);
+
+  --card: oklch(0.97 0.004 80);
+  --card-foreground: oklch(0.09 0.004 30);
+  --popover: oklch(0.98 0.004 80);
+  --popover-foreground: oklch(0.09 0.004 30);
+
+  /* Near-black primary */
+  --primary: oklch(0.09 0.004 30);
+  --primary-foreground: oklch(0.98 0.004 80);
+
+  --secondary: oklch(0.94 0.006 80);
+  --secondary-foreground: oklch(0.09 0.004 30);
+
+  --muted: oklch(0.94 0.005 80);
+  --muted-foreground: oklch(0.48 0.006 50);
+
+  /* Champagne accent */
+  --accent: oklch(0.73 0.08 70);
+  --accent-foreground: oklch(0.09 0.004 30);
+  --champagne: oklch(0.73 0.08 70);
+  --champagne-light: oklch(0.90 0.04 72);
+
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.88 0.006 70);
+  --input: oklch(0.88 0.006 70);
+  --ring: oklch(0.73 0.08 70);
+  --radius: 0.5rem;
+}
+
+.dark {
+  --background: oklch(0.09 0.004 30);
+  --foreground: oklch(0.96 0.004 80);
+
+  --card: oklch(0.13 0.004 30);
+  --card-foreground: oklch(0.96 0.004 80);
+  --popover: oklch(0.13 0.004 30);
+  --popover-foreground: oklch(0.96 0.004 80);
+
+  --primary: oklch(0.96 0.004 80);
+  --primary-foreground: oklch(0.09 0.004 30);
+
+  --secondary: oklch(0.18 0.004 30);
+  --secondary-foreground: oklch(0.96 0.004 80);
+
+  --muted: oklch(0.18 0.004 30);
+  --muted-foreground: oklch(0.62 0.005 50);
+
+  --accent: oklch(0.73 0.08 70);
+  --accent-foreground: oklch(0.09 0.004 30);
+  --champagne: oklch(0.73 0.08 70);
+  --champagne-light: oklch(0.25 0.03 60);
+
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 12%);
+  --ring: oklch(0.73 0.08 70);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+    box-sizing: border-box;
+  }
+
+  html {
+    @apply font-sans antialiased;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    overflow-x: hidden;
+  }
+
+  /* Editorial typography scale */
+  h1, h2, h3, h4 {
+    font-family: var(--font-fraunces), Georgia, serif;
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    line-height: 1.05;
+  }
+
+  p, li, span, a, label, input, textarea, button {
+    font-family: var(--font-geist-sans), system-ui, sans-serif;
+  }
+
+  /* Underline link style */
+  .link-underline {
+    @apply relative inline-block;
+  }
+  .link-underline::after {
+    content: '';
+    @apply absolute bottom-0 left-0 h-px w-0 bg-foreground transition-all duration-300 ease-out;
+  }
+  .link-underline:hover::after {
+    @apply w-full;
+  }
+
+  /* Section label chip */
+  .section-label {
+    @apply text-xs tracking-widest uppercase text-muted-foreground font-medium;
+  }
+
+  /* Image hover scale */
+  .img-hover img {
+    @apply transition-transform duration-700 ease-out;
+  }
+  .img-hover:hover img {
+    @apply scale-105;
+  }
+
+  /* Reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
