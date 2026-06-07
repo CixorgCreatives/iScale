@@ -5,13 +5,13 @@ import { SmoothScroll } from '@/components/SmoothScroll'
 import './globals.css'
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://iscale.io'),
+  metadataBase: new URL('https://cixorgads.com'),
   title: {
-    default: 'iScale — AI Content & Performance Marketing for Beauty Brands',
-    template: '%s | iScale',
+    default: 'Cixorg Ads — AI Content & Performance Marketing for Beauty Brands',
+    template: '%s | Cixorg Ads',
   },
   description:
-    'iScale is an AI performance marketing agency that creates hyper-realistic AI content for DTC beauty brands. AI product photography, model photography, branded video, and paid social — all built to scale.',
+    'Cixorg Ads is an AI performance marketing agency that creates hyper-realistic AI content for DTC beauty brands. AI product photography, model photography, branded video, and paid social — all built to scale.',
   keywords: [
     'AI content',
     'performance marketing',
@@ -21,17 +21,17 @@ export const metadata: Metadata = {
     'AI model photography',
   ],
   openGraph: {
-    title: 'iScale — AI Content & Performance Marketing for Beauty Brands',
+    title: 'Cixorg Ads — AI Content & Performance Marketing for Beauty Brands',
     description:
       'Hyper-realistic AI content and paid social performance marketing for DTC beauty brands.',
-    url: 'https://iscale.io',
-    siteName: 'iScale',
+    url: 'https://cixorgads.com',
+    siteName: 'Cixorg Ads',
     locale: 'en_US',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'iScale — AI Content & Performance Marketing for Beauty Brands',
+    title: 'Cixorg Ads — AI Content & Performance Marketing for Beauty Brands',
     description:
       'Hyper-realistic AI content and paid social performance marketing for DTC beauty brands.',
   },

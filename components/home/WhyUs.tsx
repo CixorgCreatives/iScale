@@ -24,7 +24,7 @@ export function WhyUs() {
             transition={{ duration: 0.6 }}
             className="section-label"
           >
-            Why iScale
+            Why Cixorg Ads
           </motion.p>
 
           <motion.h2
@@ -45,7 +45,7 @@ export function WhyUs() {
             className="text-base md:text-lg text-muted-foreground leading-relaxed max-w-md"
           >
             Creative drives performance. Performance data drives creative. Most agencies separate
-            the two. We don&rsquo;t. iScale runs both loops in-house — so every piece of AI content
+            the two. We don&rsquo;t. Cixorg Ads runs both loops in-house — so every piece of AI content
             is designed to test, learn, and compound.
           </motion.p>
 
@@ -74,7 +74,7 @@ export function WhyUs() {
         >
           <Image
             src="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=900&q=80"
-            alt="iScale data-driven creative process"
+            alt="Cixorg Ads data-driven creative process"
             fill
             className="object-cover"
             sizes="(max-width: 1024px) 100vw, 50vw"

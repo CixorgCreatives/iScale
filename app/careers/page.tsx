@@ -7,7 +7,7 @@ import { ArrowRight } from 'lucide-react'
 export const metadata: Metadata = {
   title: 'Careers',
   description:
-    'Join the iScale team — we\'re building the future of AI content and performance marketing for beauty brands.',
+    'Join the Cixorg Ads team — we\'re building the future of AI content and performance marketing for beauty brands.',
 }
 
 const openRoles = [
@@ -33,7 +33,7 @@ const openRoles = [
     location: 'Remote (US)',
     department: 'Strategy',
     description:
-      'Lead brand and performance audits for new iScale clients, develop creative strategies grounded in data, and own the client relationship through onboarding and into the scale phase. You\'ve worked in beauty or have a deep passion for the space.',
+      'Lead brand and performance audits for new Cixorg Ads clients, develop creative strategies grounded in data, and own the client relationship through onboarding and into the scale phase. You\'ve worked in beauty or have a deep passion for the space.',
   },
   {
     title: 'Growth Marketing Analyst',
@@ -64,20 +64,20 @@ export default function CareersPage() {
             Build the future of beauty marketing.
           </h1>
           <p className="text-base md:text-lg text-muted-foreground leading-relaxed max-w-xl">
-            iScale is a small, fully remote team. We work with some of the fastest-growing DTC
+            Cixorg Ads is a small, fully remote team. We work with some of the fastest-growing DTC
             beauty brands in the country. If you care about craft, data, and building things that
             actually compound — we want to hear from you.
           </p>
         </section>
 
-        {/* Why iScale */}
+        {/* Why Cixorg Ads */}
         <section className="px-6 md:px-16 max-w-[1400px] mx-auto mb-20 border-t border-border pt-16">
-          <p className="section-label mb-10">Why iScale</p>
+          <p className="section-label mb-10">Why Cixorg Ads</p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
               {
                 title: 'Work on the frontier.',
-                body: 'AI content and performance marketing are moving fast. At iScale, you\'ll be building with tools that didn\'t exist 18 months ago and developing expertise that almost no one in the industry has yet.',
+                body: 'AI content and performance marketing are moving fast. At Cixorg Ads, you\'ll be building with tools that didn\'t exist 18 months ago and developing expertise that almost no one in the industry has yet.',
               },
               {
                 title: 'Small team, real ownership.',

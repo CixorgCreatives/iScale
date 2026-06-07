@@ -8,7 +8,7 @@ import { ArrowRight } from 'lucide-react'
 export const metadata: Metadata = {
   title: 'Our Process',
   description:
-    'How iScale builds AI content and performance marketing systems for DTC beauty brands — from audit to scale.',
+    'How Cixorg Ads builds AI content and performance marketing systems for DTC beauty brands — from audit to scale.',
 }
 
 const steps = [
@@ -73,7 +73,7 @@ export default function ProcessPage() {
             A process built for beauty.
           </h1>
           <p className="text-base md:text-lg text-muted-foreground leading-relaxed max-w-xl">
-            iScale runs a 6-step process that takes you from audit to scale in 90 days. Every phase
+            Cixorg Ads runs a 6-step process that takes you from audit to scale in 90 days. Every phase
             is designed to generate data that makes the next phase smarter.
           </p>
         </section>

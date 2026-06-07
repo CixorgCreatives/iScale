@@ -8,7 +8,7 @@ import { ArrowRight } from 'lucide-react'
 export const metadata: Metadata = {
   title: 'Our Work',
   description:
-    'Case studies from iScale — AI content and performance marketing results for DTC beauty brands.',
+    'Case studies from Cixorg Ads — AI content and performance marketing results for DTC beauty brands.',
 }
 
 export const caseStudies = [

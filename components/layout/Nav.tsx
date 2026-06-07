@@ -44,7 +44,7 @@ export function Nav() {
             href="/"
             className="font-serif text-xl font-light tracking-tight text-foreground hover:opacity-70 transition-opacity"
           >
-            iScale
+            Cixorg Ads
           </Link>
 
           {/* Desktop nav */}

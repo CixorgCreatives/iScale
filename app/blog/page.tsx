@@ -9,7 +9,7 @@ import { getAllPosts } from '@/lib/mdx'
 export const metadata: Metadata = {
   title: 'Blog',
   description:
-    'Insights on AI content, performance marketing, and growth strategy for DTC beauty brands — from the iScale team.',
+    'Insights on AI content, performance marketing, and growth strategy for DTC beauty brands — from the Cixorg Ads team.',
 }
 
 export default function BlogPage() {

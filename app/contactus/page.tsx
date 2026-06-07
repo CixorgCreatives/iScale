@@ -6,7 +6,7 @@ import { ContactForm } from '@/components/home/ContactForm'
 export const metadata: Metadata = {
   title: 'Contact',
   description:
-    'Start a conversation with the iScale team — AI content and performance marketing for DTC beauty brands.',
+    'Start a conversation with the Cixorg Ads team — AI content and performance marketing for DTC beauty brands.',
 }
 
 export default function ContactPage() {

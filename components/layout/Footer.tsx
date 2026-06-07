@@ -58,26 +58,26 @@ export function Footer() {
       <div className="px-6 md:px-16 py-16 grid grid-cols-1 md:grid-cols-4 gap-12">
         {/* Brand */}
         <div className="md:col-span-1">
-          <p className="font-serif text-2xl font-light text-background mb-4">iScale</p>
+          <p className="font-serif text-2xl font-light text-background mb-4">Cixorg Ads</p>
           <p className="text-sm text-background/60 leading-relaxed max-w-xs">
-            iScale removes guesswork from beauty marketing — replacing scattered creatives with
+            Cixorg Ads removes guesswork from beauty marketing — replacing scattered creatives with
             data-driven AI content and performance systems built to scale.
           </p>
           <div className="flex items-center gap-4 mt-6">
             <a
-              href="https://instagram.com/iscale.io"
+              href="https://instagram.com/cixorgads"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="iScale on Instagram"
+              aria-label="Cixorg Ads on Instagram"
               className="text-background/60 hover:text-background transition-colors text-xs font-medium tracking-wide uppercase"
             >
               IG
             </a>
             <a
-              href="https://linkedin.com/company/iscale"
+              href="https://linkedin.com/company/cixorg-ads"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="iScale on LinkedIn"
+              aria-label="Cixorg Ads on LinkedIn"
               className="text-background/60 hover:text-background transition-colors text-xs font-medium tracking-wide uppercase"
             >
               LI
@@ -139,9 +139,9 @@ export function Footer() {
 
       <div className="border-t border-background/10 px-6 md:px-16 py-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
         <p className="text-xs text-background/40">
-          © {new Date().getFullYear()} iScale. All rights reserved.
+          © {new Date().getFullYear()} Cixorg Ads. All rights reserved.
         </p>
-        <p className="text-xs text-background/40">hello@iscale.io</p>
+        <p className="text-xs text-background/40">cixorgstudios@gmail.com</p>
       </div>
     </footer>
   )

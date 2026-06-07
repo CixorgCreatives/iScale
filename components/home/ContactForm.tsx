@@ -109,9 +109,9 @@ export function ContactForm() {
             className="mt-10 space-y-3"
           >
             {[
-              ['Email', 'hello@iscale.io'],
-              ['Instagram', '@iscale.io'],
-              ['LinkedIn', 'linkedin.com/company/iscale'],
+              ['Email', 'cixorgstudios@gmail.com'],
+              ['Instagram', '@cixorgads'],
+              ['LinkedIn', 'linkedin.com/company/cixorg-ads'],
             ].map(([label, value]) => (
               <div key={label} className="flex items-center gap-3 text-sm">
                 <span className="text-muted-foreground w-20">{label}</span>

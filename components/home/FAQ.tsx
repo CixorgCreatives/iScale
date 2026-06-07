@@ -13,16 +13,16 @@ import { ArrowRight } from 'lucide-react'
 
 const faqs = [
   {
-    q: 'Who is iScale best suited for?',
-    a: "iScale is built for DTC beauty and skincare brands doing at least $10k/month in ad spend who are ready to scale. We work best with founders who understand that creative is the primary lever in paid social — and want a partner who can both build the content and prove it works. If you're pre-revenue or just testing the market, our consulting tier is a better starting point.",
+    q: 'Who is Cixorg Ads best suited for?',
+    a: "Cixorg Ads is built for DTC beauty and skincare brands doing at least $10k/month in ad spend who are ready to scale. We work best with founders who understand that creative is the primary lever in paid social — and want a partner who can both build the content and prove it works. If you're pre-revenue or just testing the market, our consulting tier is a better starting point.",
   },
   {
     q: 'How does your pricing work?',
     a: "We offer three tiers: Content-only (AI photography and video production), Performance-only (paid social management), and Full-Stack (both, with strategy included). Pricing starts at $3,000/mo for content and $5,000/mo for performance management. Full-stack engagements are custom-scoped. There are no hidden setup fees, and we don't take a percentage of ad spend.",
   },
   {
-    q: 'What makes iScale different?',
-    a: "Most agencies either make content or run ads — rarely both, and almost never with AI. iScale treats AI-generated content as a performance tool, not a cost-cutting trick. Every visual we produce is designed with paid social placements in mind, tested systematically, and iterated based on real data. We close the loop between creative and performance in a way most agencies simply can't.",
+    q: 'What makes Cixorg Ads different?',
+    a: "Most agencies either make content or run ads — rarely both, and almost never with AI. Cixorg Ads treats AI-generated content as a performance tool, not a cost-cutting trick. Every visual we produce is designed with paid social placements in mind, tested systematically, and iterated based on real data. We close the loop between creative and performance in a way most agencies simply can't.",
   },
   {
     q: 'How do we know which services we actually need?',

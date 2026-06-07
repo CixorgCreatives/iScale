@@ -77,7 +77,7 @@ const studyDetails: Record<
     approach:
       'We trained a custom AI model system using Éclat\'s brand guidelines, previous shoot references, and their defined customer ICP profiles. In week one, we delivered 40 lifestyle images across 6 model profiles — different ages, skin tones, and aesthetic contexts. Éclat\'s creative team approved 35 of the 40 on first review.',
     results:
-      'Éclat eliminated casting costs entirely for their evergreen content program. Campaign CPM dropped 60% as fresher, more diverse model imagery improved relevance scores. Approval cycles went from 6 weeks to 3 days. They now run a continuous content program that would have been cost-prohibitive before iScale.',
+      'Éclat eliminated casting costs entirely for their evergreen content program. Campaign CPM dropped 60% as fresher, more diverse model imagery improved relevance scores. Approval cycles went from 6 weeks to 3 days. They now run a continuous content program that would have been cost-prohibitive before Cixorg Ads.',
     images: [
       'https://images.unsplash.com/photo-1619451334792-150fd785ee74?w=800&q=80',
       'https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=800&q=80',

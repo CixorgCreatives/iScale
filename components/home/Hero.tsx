@@ -8,18 +8,18 @@ import { ArrowRight } from 'lucide-react'
 
 const teamMembers = [
   {
-    name: 'Aria Chen',
+    name: 'Anshuman Dash',
     role: 'Creative Director',
     avatar: 'https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=120&q=80',
   },
   {
-    name: 'Marcus Reid',
-    role: 'Performance Lead',
+    name: 'Ayush Kumar',
+    role: 'Technical Lead',
     avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=120&q=80',
   },
   {
-    name: 'Zoe Park',
-    role: 'AI Content Lead',
+    name: 'Kaushik Kumar',
+    role: 'Marketing Lead',
     avatar: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=120&q=80',
   },
 ]
@@ -74,7 +74,7 @@ export function Hero() {
             ))}
           </div>
           <p className="text-sm text-muted-foreground">
-            {teamMembers.map((m) => m.name.split(' ')[0]).join(', ')} — the iScale team
+            {teamMembers.map((m) => m.name.split(' ')[0]).join(', ')} — the Cixorg Ads team
           </p>
         </motion.div>
 
@@ -83,7 +83,7 @@ export function Hero() {
           variants={itemVariants}
           className="font-serif text-5xl md:text-7xl lg:text-[6vw] xl:text-[5.5rem] leading-[1.02] tracking-tight text-foreground max-w-4xl"
         >
-          AI content and performance marketing for beauty brands.
+          AI Content and Performance Marketing for Brands.
         </motion.h1>
 
         {/* Sub-line + CTA */}
@@ -92,7 +92,7 @@ export function Hero() {
           className="flex flex-col sm:flex-row items-start sm:items-center gap-6"
         >
           <p className="text-base md:text-lg text-muted-foreground max-w-sm leading-relaxed">
-            Designing the future of beauty, today.
+            Designing the future of branding, today.
           </p>
           <Link
             href="/contactus"

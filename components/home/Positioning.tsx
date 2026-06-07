@@ -18,8 +18,8 @@ export function Positioning() {
         transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
         className="font-serif text-2xl md:text-4xl lg:text-5xl leading-snug text-foreground max-w-4xl"
       >
-        iScale is an AI performance marketing agency that creates hyper-realistic AI content for
-        DTC beauty brands — from product photography to paid social, all at a fraction of
+        Cixorg Ads is an AI Content and performance marketing agency that creates hyper-realistic AI content for
+        DTC brands, from product posters and AI Custom Ads to paid social, all at a fraction of
         traditional costs.
       </motion.p>
 

@@ -8,14 +8,14 @@ import { ArrowRight } from 'lucide-react'
 export const metadata: Metadata = {
   title: 'About',
   description:
-    'Meet the iScale team — the people building AI-powered content and performance marketing for DTC beauty brands.',
+    'Meet the Cixorg Ads team — the people building AI-powered content and performance marketing for DTC beauty brands.',
 }
 
 const team = [
   {
     name: 'Aria Chen',
     role: 'Co-founder & Creative Director',
-    bio: 'Aria spent 8 years directing creative at beauty brands including Glossier and Drunk Elephant before founding iScale. She leads the AI content studio and sets the visual direction for every client.',
+    bio: 'Aria spent 8 years directing creative at beauty brands including Glossier and Drunk Elephant before founding Cixorg Ads. She leads the AI content studio and sets the visual direction for every client.',
     image: 'https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=600&q=80',
   },
   {
@@ -27,7 +27,7 @@ const team = [
   {
     name: 'Zoe Park',
     role: 'Head of AI Content',
-    bio: 'Zoe trained as a computational photographer and was an early researcher in generative image models for e-commerce. At iScale, she leads the technical pipeline that makes photorealistic AI content possible at scale.',
+    bio: 'Zoe trained as a computational photographer and was an early researcher in generative image models for e-commerce. At Cixorg Ads, she leads the technical pipeline that makes photorealistic AI content possible at scale.',
     image: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=600&q=80',
   },
 ]
@@ -54,14 +54,14 @@ export default function AboutPage() {
       <main className="pt-32 pb-0">
         {/* Hero */}
         <section className="px-6 md:px-16 max-w-[1400px] mx-auto mb-20">
-          <p className="section-label mb-4">About iScale</p>
+          <p className="section-label mb-4">About Cixorg Ads</p>
           <h1 className="font-serif text-5xl md:text-7xl text-foreground leading-tight max-w-3xl mb-8">
             Built for beauty. Powered by AI.
           </h1>
           <p className="text-base md:text-lg text-muted-foreground leading-relaxed max-w-xl">
-            iScale was founded in 2023 by two brand builders and an AI researcher who saw the same
+            Cixorg Ads was founded in 2023 by two brand builders and an AI researcher who saw the same
             problem everywhere: beauty brands burning budget on content that looked beautiful but
-            performed terribly. We built iScale to fix that — an agency where creative and
+            performed terribly. We built Cixorg Ads to fix that — an agency where creative and
             performance are one system, not two departments.
           </p>
         </section>
@@ -70,7 +70,7 @@ export default function AboutPage() {
         <div className="relative w-full overflow-hidden mb-24" style={{ height: 500 }}>
           <Image
             src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=1600&q=80"
-            alt="iScale team at work"
+            alt="Cixorg Ads team at work"
             fill
             className="object-cover"
             sizes="100vw"

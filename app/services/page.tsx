@@ -8,7 +8,7 @@ import { ArrowRight, Check } from 'lucide-react'
 export const metadata: Metadata = {
   title: 'Services',
   description:
-    'AI content creation, performance marketing, and beauty consulting services from iScale.',
+    'AI content creation, performance marketing, and beauty consulting services from Cixorg Ads.',
 }
 
 export const services = [
